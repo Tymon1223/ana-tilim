@@ -238,6 +238,9 @@ p{margin:0}
 .num:active{transform:translateY(.15rem)}
 .num.used{opacity:.25;box-shadow:none}
 .opsrow{display:grid;grid-template-columns:repeat(6,1fr);gap:.5rem}
+.opsrow.two{grid-template-columns:1fr 1fr}
+.lcount{text-align:center;font-size:.9rem;color:var(--chalk-3);margin-top:-.2rem}
+.lcount.fit{color:var(--good);font-weight:700}
 .opb{height:3.4rem;border-radius:.7rem;background:var(--slate-2);border:1px solid var(--line);font-family:var(--f-display);font-weight:700;font-size:1.4rem;color:var(--yellow)}
 .opb.fn{color:var(--chalk-2);font-size:1.1rem}
 .expr{font-family:var(--f-display);font-weight:700;font-size:1.9rem;min-height:3.6rem;display:flex;align-items:center;justify-content:center;gap:.4rem;border-bottom:3px dashed var(--line-2);letter-spacing:.04em;flex-wrap:wrap}
@@ -685,27 +688,27 @@ var STAGE = {
   3: { icon: '🧩', name: 'Сөз құра', sub: 'Әріптен сөз' }
 };
 var Q1 = [
-  { t: 'Абайдың азан шақырып қойған шын есімі қандай?', n: '' },
-  { t: '«Ат» сөзі буынның қай түріне жатады?', n: '' },
-  { t: '«Оқушымен» сөзі қай септікте тұр?', n: '' },
-  { t: '«Қозы Көрпеш – Баян сұлу» жыры қай жанрға жатады?', n: '' },
+  { t: 'Қазақ тілінде қанша септік бар?', n: '' },
+  { t: '«Әттең», «пай-пай», «ух» сөздері қай сөз табына жатады?', n: '' },
+  { t: 'Буын үндестігі (тіл үндестігі) дегеніміз не?', n: '' },
   { t: 'Қазақ әдебиетіндегі тұңғыш роман – «Бақытсыз Жамалдың» авторы кім?', n: '' },
-  { t: 'Ахмет Байтұрсынұлының 1909 жылы Петербургте шыққан мысалдар жинағы қалай аталады?', n: '' },
-  { t: 'Мақалды толықтыр: «Тіл тас жарады, тас жармаса, … жарады»', n: '' },
-  { t: '«Тайға таңба басқандай» тұрақты тіркесі нені білдіреді?', n: '' },
-  { t: '«Жомарт» сөзіне қарсы мағыналы (антоним) сөз қайсы?', n: '' },
-  { t: '«Ақ киімді, денелі, ақ сақалды…» деп басталатын Абай өлеңі қалай аталады?', n: '' }
+  { t: 'Дауысты дыбыстардың қайталануынан туатын үндестік қалай аталады?', n: '' },
+  { t: 'Шығармадағы оқиғаның ең шиеленіскен, шешуші тұсы қалай аталады?', n: '' },
+  { t: 'Ахмет Байтұрсынұлының 1926 жылы шыққан, қазақ әдебиет теориясының негізін салған еңбегі қайсы?', n: '' },
+  { t: '«Зар заман» ұғымын қазақ әдебиеттануына алғаш енгізген ғалым кім?', n: '' },
+  { t: 'Абай «Қараңғы түнде тау қалғыпты» Лермонтов аудармасы арқылы қазақшалады. Түпнұсқаны жазған ақын кім?', n: '' },
+  { t: 'Қазақ жазуы 1929–1940 жылдары қай графиканы негізге алды?', n: '' }
 ];
 var WORD = ['Қ', 'А', 'З', 'Ы', 'Н', 'А'];
 var Q2 = [
-  'Ілияс Жансүгіровтің поэмасына арқау болған, Ақан серінің аламан бәйгеде мерт болған әйгілі тұлпары қалай аталады?',
-  'Мағынасы бір-біріне қарама-қарсы сөздер («биік – аласа», «ащы – тұщы») тіл білімінде қалай аталады?',
-  'Алтын мен күмістен сақина, білезік, сырға соғатын шебер кім? Сөзге шебер адамды да «сөз …» дейді.',
-  '1879 жылы «Қазақ хрестоматиясын» шығарған ұлы ағартушының есімі кім? Тек есімін жаз.',
-  'Мақалды толықтыр: «Қоянды қамыс өлтіреді, ерді … өлтіреді».',
-  'Байбөрінің ұлы, Гүлбаршынның жары, Байшұбар тұлпарын мінген батыр кім?'
+  'Шығыс әдебиетінен енген, діни немесе ғашықтық сюжетке құрылған дастан іспетті жыр жанры қалай аталады?',
+  'Өлең жолдарының басында бір сөздің немесе дыбыстың қайталануы – қандай көркемдік тәсіл?',
+  'ХІХ ғасырдағы отаршылдық зардабын жоқтаған ақындар шоғырының әдебиеттегі ағымы қалай аталады? Екі сөзден тұрады.',
+  'Өлеңдегі буын, екпін, кідірістің қайталануынан туатын саз, өлең сазының өлшемі қалай аталады?',
+  'Шығыс поэзиясындағы дәстүр: бұрынғы белгілі шығарманың сюжетіне өзінше жауап жазу. «…гөйлік» деп те айтылады.',
+  'Мысал өлеңдерде жан-жануар бейнесі арқылы адам мінін көрсету тәсілі қалай аталады?'
 ];
-var WAGER = 'Мұхтар Әуезовтің «Абай жолы» роман-эпопеясының бірінші кітабы қай тараумен басталады? Тараудың атын жаз.';
+var WAGER = 'Ахмет Байтұрсынұлы «Әдебиет танытқышта» эпосты – «әуезе», лириканы – «толғау» деп атаған. Ал драманы қалай атаған?';
 var QUOTES = [
   'Ана тілің – арың бұл, ұятың боп тұр бетте. (Қадыр Мырза Әли)',
   'Білімді болуға – оқу, бай болуға – кәсіп, күшті болуға – бірлік керек. (Ахмет Байтұрсынұлы)',
@@ -1127,11 +1130,24 @@ function builderBlock(id, nums, target) {
   var toks = exprTokens(id), used = {}; toks.forEach(function (t) { if (t.n != null) used[t.n] = 1; });
   var str = toks.map(function (t) { return t.s; }).join('');
   var numsH = '<div class="nums">' + nums.map(function (n, i) { return '<button type="button" class="num ' + (used[i] ? 'used' : '') + '" data-act="tnum" data-id="' + id + '" data-i="' + i + '"' + (used[i] ? ' disabled' : '') + '>' + esc(n) + '</button>'; }).join('') + '</div>';
-  var fn = '<div class="opsrow"><button type="button" class="opb fn" data-act="tdel" data-id="' + id + '">⌫</button><button type="button" class="opb fn" data-act="tclr" data-id="' + id + '">C</button><span></span><span></span><span></span><span></span></div>';
+  var fn = '<div class="opsrow two"><button type="button" class="opb fn" data-act="tdel" data-id="' + id + '">⌫ Өшіру</button><button type="button" class="opb fn" data-act="tclr" data-id="' + id + '">C Тазалау</button></div>';
   var shown = toks.map(function (t) { return esc(t.d); }).join('');
-  var ok = str.length >= 2;
-  var ex = '<div class="expr">' + (shown ? '<span class="val">' + shown + '</span>' : '<span class="ph">Әріптерді ретімен басып сөз құра</span>') + '</div>';
-  return '<div class="kp" data-kp="' + id + '">' + ex + numsH + fn + '<button type="button" class="btn wide" data-act="tsubmit" data-id="' + id + '"' + (ok ? '' : ' disabled') + '>' + (ok ? '✓ «' + esc(str) + '» тексеру' : 'Кемінде 2 әріп таңда') + '</button></div>';
+  var ok = str.length >= 2, need = roundOf(+id.split(':')[1]);
+  need = need && need.len;
+  var cnt = need ? '<p class="lcount' + (str.length === need ? ' fit' : '') + '">' + str.length + ' / ' + need + ' әріп</p>' : '';
+  var ex = '<div class="expr">' + (shown ? '<span class="val">' + shown + '</span>' : '<span class="ph">Әріптерді ретімен басып сөз құра</span>') + '</div>' + cnt;
+  return '<div class="kp" data-kp="' + id + '">' + ex + numsH + fn + '<button type="button" class="btn wide" data-act="tsubmit" data-id="' + id + '"' + (ok ? '' : ' disabled') + '>' + (ok ? '✓ «' + esc(str) + '» тексеру' : 'Кемінде 2 әріп таңда') + '</button><p class="kbhint">Пернетақтадан да жазуға болады: әріп, ⌫ және Enter</p></div>';
+}
+function builderKey(id, k) {
+  var rd = roundOf(+id.split(':')[1]); if (!rd || !rd.nums) return;
+  if (k === 'del') { S.exprT[id] = exprTokens(id).slice(0, -1); S.uiv++; render(true); return; }
+  if (k === 'clr') { S.exprT[id] = []; S.uiv++; render(true); return; }
+  var L = k.toUpperCase(), used = {};
+  exprTokens(id).forEach(function (t) { if (t.n != null) used[t.n] = 1; });
+  for (var i = 0; i < rd.nums.length; i++) {
+    if (!used[i] && rd.nums[i] === L) { pushTok(id, { s: rd.nums[i], d: rd.nums[i], n: i }); S.uiv++; render(true); return; }
+  }
+  toast('«' + L + '» әрпі қалмады');
 }
 function teamS3(P) {
   var sn = S.snap, s = sn.settings;
@@ -2272,12 +2288,18 @@ document.addEventListener('keydown', function (e) {
     else if (e.key === 'm' || e.key === 'M') toggleSound();
     return;
   }
-  var kp = app.querySelector('[data-kp]'); if (!kp || !kp.querySelector('.keys')) return;
-  var id = kp.getAttribute('data-kp'), k = e.key;
-  if (k && k.length === 1 && KZ_LETTERS.indexOf(k.toUpperCase()) >= 0) keyPress(id, k);
-  else if (k === 'Backspace') { e.preventDefault(); keyPress(id, 'del'); }
-  else if (k === ' ' || k === '-') { e.preventDefault(); keyPress(id, k); }
-  else if (k === 'Enter') { e.preventDefault(); doSubmit(id); }
+  var kp = app.querySelector('[data-kp]'); if (!kp) return;
+  var id = kp.getAttribute('data-kp'), k = e.key, bld = !!kp.querySelector('.nums');
+  if (!bld && !kp.querySelector('.keys')) return;
+  if (k && k.length === 1 && KZ_LETTERS.indexOf(k.toUpperCase()) >= 0) { if (bld) builderKey(id, k); else keyPress(id, k); }
+  else if (k === 'Backspace') { e.preventDefault(); if (bld) builderKey(id, 'del'); else keyPress(id, 'del'); }
+  else if (k === 'Escape' && bld) { e.preventDefault(); builderKey(id, 'clr'); }
+  else if ((k === ' ' || k === '-') && !bld) { e.preventDefault(); keyPress(id, k); }
+  else if (k === 'Enter') {
+    e.preventDefault();
+    if (bld) { S.draft[id] = exprTokens(id).map(function (t) { return t.s; }).join(''); if ((S.draft[id] || '').length >= 2) doSubmit(id); }
+    else doSubmit(id);
+  }
 });
 window.addEventListener('resize', function () { if (S.mode === 'host' && S.snap) { S.hostLayout = ''; render(true); } });
 
